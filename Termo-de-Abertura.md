@@ -1,1 +1,15 @@
 # Projeto FTTH Morada Nobre
+
+###Sumário
+
+1. Objetivos do Projeto
+2. Justificativa do Projeto
+3. Oportunidades do Projeto
+4. Escopo do Projeto
+5. Premissas
+6. Restrições
+7. Principais Riscos Identificados
+8. Estratégia de Comunicação
+9. Ferramentas
+10. Estimativa de Custos
+11. Marcos e Entregas Principais
