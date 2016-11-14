@@ -13,3 +13,7 @@
 9. Ferramentas
 10. Estimativa de Custos
 11. Marcos e Entregas Principais
+
+
+# 1. Objetivos do Projeto
+
