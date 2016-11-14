@@ -7,4 +7,4 @@
 ####Gerência de Projeto
 ======
 
-- [TAP - Termo de Abertura do Projeto](https://github.com/standart/morada_nobre/wiki)
+- [TAP - Termo de Abertura do Projeto](https://github.com/standart/morada_nobre/wiki/Termo-de-Abertura)
